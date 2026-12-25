@@ -120,7 +120,7 @@ Nothing in this module cross-checks `features` against `microarch`.
 
 ```nix
 {
-  inputs.nixcpu.url = "git+https://git.corbet.ch/corbet-nix/nixcpu-corbet-ch.git";
+  inputs.nixcpu.url = "git+https://git.corbet.ch/corbet-nix/nixcpu.git";
 
   outputs = { self, nixpkgs, nixcpu, ... }: {
     nixosConfigurations.host-a = nixpkgs.lib.nixosSystem {
