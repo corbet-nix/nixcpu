@@ -35,7 +35,7 @@
       # has to be evaluated on. Only `checks` and `formatter` were ever system-scoped here.
       supportedSystems = [ "x86_64-linux" ];
       forAllSystems = lib.genAttrs supportedSystems;
-      pkgsFor = system: import nixpkgs { inherit system; };
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
     in
     {
       # One facts file for all three backends: no `pkgs` argument, only options/assertions. The
